@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts)                    |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | ---------------------------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU005011             |                   | fait    | 0e25e9cf247a3de1b0f615d897baa00a61fca4b3 |
+| 1     | Table `categorie`, menu issu de la base                           | ETU004788             |                   | fait    | 79b7f8e77404c447751b38958c91dc87099f4fb5 |
+| 2     | Table `produit`, liste des produits d'une catégorie               | ETU004788             |                   | encours |                                          |
+| 3     | Fiche produit                                                     |                       |                   |         |                                          |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |         |                                          |
+| 5     | Backoffice : modification                                         |                       |                   |         |                                          |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |         |                                          |
+| 7     | CRUD catégorie, validations                                       |                       |                   |         |                                          |
 
 ---
 
@@ -66,22 +66,21 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure : 15 dec éà26**
-- **Auteur :** Antonio RAKOTOARISOA
-- **Outil et modèle :** Claude Sonnet 5.5
-- **Étape concernée : 2.2 **
-- **Objectif visé : comprendre la 3eme argument de `Flight::render`**
+- **Date et heure :**
+- **Auteur :** Prénom NOM
+- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
+- **Étape concernée :**
+- **Objectif visé :**
 
 **Prompt envoyé :**
 
 ```text
-Flight::render('partials/header', ['categories' => $cats], 'header');
-c'est quoi la 3eme argument
+(coller ici le prompt complet)
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
-> La 3eme argument, c'est le nom de la variable ou stocker le rendu
-> exemple : `Flight::render('partials/header', ['categories' => $cats], 'header');`
+
+> ...
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
