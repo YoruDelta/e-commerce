@@ -19,10 +19,10 @@
 
 ### Membres du groupe
 
-| N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
-|---|---|---|---|---|---|
-| 1 |RAKOTOARISOA | Finoana Michel Antonio Frederic| 4788| antonio777uchiha@gmail.com | |
-| 2 |RABARISON | Iary-Ntsu Cristah | 5011 | | |
+| N°  | Nom          | Prénom                          | Numéro d'étudiant | E-mail                     | Identifiant Git (pseudo et e-mail des commits) |
+| --- | ------------ | ------------------------------- | ----------------- | -------------------------- | ---------------------------------------------- |
+| 1   | RAKOTOARISOA | Finoana Michel Antonio Frederic | 4788              | antonio777uchiha@gmail.com |                                                |
+| 2   | RABARISON    | Iary-Ntsu Cristah               | 5011              | rabarisonnathy@gmail.com   |                                                |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
+| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
+| 3     | Fiche produit                                                     |                       |                   |        |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
+| 5     | Backoffice : modification                                         |                       |                   |        |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
 
 ---
 
