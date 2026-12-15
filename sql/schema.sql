@@ -24,3 +24,14 @@ INSERT INTO produit (nom, prix, description, note, photo, categorie_id) VALUES
 ('School Collection', 80.00,'Lorem ipsum dolor sit amet, consectetur adipiscing elit.', 4, 'assets/images/kid-01.jpg', 3),
 ('Summer Cap',        12.00,'Lorem ipsum dolor sit amet, consectetur adipiscing elit.', 5, 'assets/images/kid-02.jpg', 3),
 ('Classic Kid',       30.00,'Lorem ipsum dolor sit amet, consectetur adipiscing elit.', 4, 'assets/images/kid-03.jpg', 3);
+
+
+UPDATE produit SET photo = '/assets/images/classic-spring.jpg'    WHERE id = 1;
+UPDATE produit SET photo = '/assets/images/air-force-1-x.jpg'     WHERE id = 2;
+UPDATE produit SET photo = '/assets/images/love-nana-20.jpg'      WHERE id = 3;
+UPDATE produit SET photo = '/assets/images/new-green-jacket.jpg'  WHERE id = 4;
+UPDATE produit SET photo = '/assets/images/classic-dress.jpg'     WHERE id = 5;
+UPDATE produit SET photo = '/assets/images/spring-collection.jpg' WHERE id = 6;
+UPDATE produit SET photo = '/assets/images/school-collection.jpg' WHERE id = 7;
+UPDATE produit SET photo = '/assets/images/summer-cap.jpg'        WHERE id = 8;
+UPDATE produit SET photo = '/assets/images/classic-kid.jpg'       WHERE id = 9;

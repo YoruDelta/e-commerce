@@ -20,6 +20,10 @@ Flight::group('', function () use ($page) {
     Flight::route('GET /categorie/@id:[0-9]+', function ($id) use ($page) {
         $page->produitsParCategorie((int) $id);
     });
+
+    Flight::route('GET /produit/@id:[0-9]+', function ($id) use ($page) {
+        $page->fiche((int) $id);
+    }  );
 });
 
 Flight::start();

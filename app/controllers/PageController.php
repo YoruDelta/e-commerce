@@ -34,4 +34,13 @@ class PageController {
             'produits'  => $this->produit->parCategorie($id),
         ]);
     }
+
+    public function fiche(int $id) {
+        $produit = $this->produit->trouver($id);
+        if ($produit === null) {
+            Flight::notFound();
+            return;
+        }
+        $this->page('fiche', $produit['nom'], ['produit' => $produit]);
+    }
 }

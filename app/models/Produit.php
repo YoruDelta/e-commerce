@@ -17,4 +17,14 @@ class Produit {
         $stmt->execute([$idCategorie]);
         return $stmt->fetchAll();
     }
+
+    public function trouver(int $id): ?array {
+        $stmt = $this->db->prepare(
+            'SELECT id, nom, prix, description, note, photo, categorie_id
+            FROM produit
+            WHERE id = ?'
+        );
+        $stmt->execute([$id]);
+        return $stmt->fetch() ?: null;
+    }
 }

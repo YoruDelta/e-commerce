@@ -1,0 +1,35 @@
+public/assets/images
+├── about-us-page-heading.jpg
+├── baner-right-image-01.jpg
+├── baner-right-image-02.jpg
+├── baner-right-image-03.jpg
+├── baner-right-image-04.jpg
+├── close.png
+├── explore-image-01.jpg
+├── explore-image-02.jpg
+├── instagram-01.jpg
+├── instagram-02.jpg
+├── instagram-03.jpg
+├── instagram-04.jpg
+├── instagram-05.jpg
+├── instagram-06.jpg
+├── kid-01.jpg
+├── kid-02.jpg
+├── kid-03.jpg
+├── left-banner-image.jpg
+├── loading.gif
+├── logo.png
+├── men-01.jpg
+├── men-02.jpg
+├── men-03.jpg
+├── next.png
+├── prev.png
+├── products-page-heading.jpg
+├── single-product-01.jpg
+├── single-product-02.jpg
+├── white-logo.png
+├── women-01.jpg
+├── women-02.jpg
+└── women-03.jpg
+
+1 directory, 32 files
