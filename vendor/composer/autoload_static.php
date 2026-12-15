@@ -15,12 +15,20 @@ class ComposerStaticInitd61a0cb6fcf6ab3ffe7746c206409094
         array (
             'flight\\' => 7,
         ),
+        'a' =>
+        array (
+            'app\\' => 4,
+        ),
     );
 
     public static $prefixDirsPsr4 = array (
         'flight\\' =>
         array (
             0 => __DIR__ . '/..' . '/flightphp/core/flight',
+        ),
+        'app\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/app',
         ),
     );
 

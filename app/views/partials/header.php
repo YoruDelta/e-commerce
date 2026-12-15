@@ -1,4 +1,10 @@
-        <!-- ***** Preloader Start ***** -->
+<?php
+/**
+ * @var array $categories
+ */
+?>
+
+<!-- ***** Preloader Start ***** -->
     <div id="preloader">
         <div class="jumper">
             <div></div>
@@ -23,6 +29,10 @@
                         <!-- ***** Menu Start ***** -->
                         <ul class="nav">
                             <li class="scroll-to-section"><a href="index.html" class="active">Home</a></li>
+                            <?php foreach($categories as $categorie) : ?>
+                                <li class="scroll-to-section"><a href="index.html"><?= $categorie['nom'] ?></a></li>
+                            <?php endforeach; ?>
+
                             <li class="scroll-to-section"><a href="index.html">Men's</a></li>
                             <li class="scroll-to-section"><a href="index.html">Women's</a></li>
                             <li class="scroll-to-section"><a href="index.html">Kid's</a></li>
