@@ -66,21 +66,22 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure : 15 dec éà26**
+- **Auteur :** Antonio RAKOTOARISOA
+- **Outil et modèle :** Claude Sonnet 5.5
+- **Étape concernée : 2.2 **
+- **Objectif visé : comprendre la 3eme argument de `Flight::render`**
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Flight::render('partials/header', ['categories' => $cats], 'header');
+c'est quoi la 3eme argument
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
-
-> ...
+> La 3eme argument, c'est le nom de la variable ou stocker le rendu
+> exemple : `Flight::render('partials/header', ['categories' => $cats], 'header');`
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
