@@ -1,5 +1,5 @@
 {
     "require": {
-        "php-upgrade-preflight/core": "^0.3.5"
+        "flightphp/core": "^3.19"
     }
 }
