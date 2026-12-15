@@ -28,14 +28,14 @@
                         <!-- ***** Logo End ***** -->
                         <!-- ***** Menu Start ***** -->
                         <ul class="nav">
-                            <li class="scroll-to-section"><a href="index.html" class="active">Home</a></li>
-                            <?php foreach($categories as $categorie) : ?>
-                                <li class="scroll-to-section"><a href="index.html"><?= $categorie['nom'] ?></a></li>
-                            <?php endforeach; ?>
+                        <li class="scroll-to-section"><a href="." class="active">Home</a></li>
+                        <?php foreach ($categories as $categorie) : 
+                            ?>
 
-                            <li class="scroll-to-section"><a href="index.html">Men's</a></li>
-                            <li class="scroll-to-section"><a href="index.html">Women's</a></li>
-                            <li class="scroll-to-section"><a href="index.html">Kid's</a></li>
+                            <li class="scroll-to-section">
+                                <a href="/categorie/<?= (int) $categorie['id'] ?>"><?= htmlspecialchars($categorie['nom']) ?></a>
+                            </li>
+                        <?php endforeach; ?>
                             <li class="submenu">
                                 <a href="javascript:;">Pages</a>
                                 <ul>

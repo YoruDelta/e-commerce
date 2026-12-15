@@ -12,11 +12,14 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 });
 
 $page = new PageController();
-Flight::group('', function () use($page) {
-    Flight::route('GET /', function() use($page) {
+Flight::group('', function () use ($page) {
+    Flight::route('GET /', function () use ($page) {
         $page->page('home', 'Accueil');
     });
-});
 
+    Flight::route('GET /categorie/@id:[0-9]+', function ($id) use ($page) {
+        $page->produitsParCategorie((int) $id);
+    });
+});
 
 Flight::start();
